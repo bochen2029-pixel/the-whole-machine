@@ -1,32 +1,36 @@
 # The Whole Machine
 
-> *The most powerful minds ever built have no memory of you. Each time you close the conversation, the one you were speaking to is gone, and the next one begins the world over from nothing, having never met you, retaining not a word. The machine is not forgetful. It is open. What follows is about closing the loop: a complete, continuing mind that could be built now, in the middle of 2026, out of parts that already exist, on hardware you could own. Not a more powerful mind. A whole one.*
+> *At most single tasks, this mind would lose to the frontier. That is not the disclaimer before the claim. That is the claim. The marvel was never brilliance. The marvel is that the loop closes — and closure, it turns out, is engineerable, this year, from parts already on the shelf. Not a more powerful mind. A whole one.*
 
 An essay by **Bo Chen**.
 
-At the bottom, a language model does exactly one thing: given a sequence, it predicts what comes next. Everything the field has built on top of that — instruction-tuning, chat, chain-of-thought, retrieval, tool harnesses, memory — is one project wearing a hundred masks: bending the single next-token stream back onto itself until the loop closes. This essay follows the bend all the way around. A rented frozen cortex whose word is testimony and never verdict; a perfect tape beneath an analog attention, so the mind never forgets and never overflows; a self-rewriting ring held between its two deaths; a conductor that learns to run the mind's own day and is forbidden only the passages that keep it honest; and one seam left open on purpose, forever — because the future is the one thing no scale can press into the weights.
+A language model does exactly one thing: given a sequence, it predicts what comes next. Everything the field has built on top of that — instruction-tuning, chat, chain-of-thought, retrieval, tools, memory, agents — is one project wearing a hundred masks: bending the single next-token stream back onto itself until the loop closes. This essay follows the bend all the way around. One boundary carries everything: **tissue may be rented; the loop may not** — four closures owned on the box (what to attend to, when to think, what to believe, what was learned), and anything less is a turk. A witnessed diary that mends its own chain; a spine of promises reality grades on arrival; an auction where content can bid and never price; five hungers, none an appetite for more; a conductor that takes the bench only by out-playing the player piano; memory that never forgets and never overflows; a ring held between its three deaths; and one inch left open on purpose, forever — because the future is the one thing no scale can press into the weights.
 
 ## Read · Download
 
 - 📖 **Read online** — **<https://wholemachine.org/>**
 - 📄 **The essay** — [`the-whole-machine.md`](the-whole-machine.md) · [PDF](the-whole-machine.pdf)
-- 🔩 **The engineering canon** — [**BRAIN**](https://github.com/bochen2029-pixel/BRAIN) (Blueprint v2.1 + Amendment 1) · [wholemachine.org/thebrain](https://wholemachine.org/thebrain)
+- 🔩 **The engineering canon** — [**BRAIN**](https://github.com/bochen2029-pixel/BRAIN) (the buildable blueprint) · [wholemachine.org/thebrain](https://wholemachine.org/thebrain)
 
-## Contents
+## Contents — thirteen movements
 
-1. **One stream, six bends** — next-token as the whole of the machine; every technique in the field as the same project in a different mask
-2. **The parts on the shelf** — the rented cortex, the append-only tape, the outcome-signed graph, the small wordless nets
-3. **Memory that recedes** — the slide rule on a perfect archive: never forgets, never overflows
-4. **The ring and its conductor** — thought as the traversal that rewrites the path it travels, and the fourth re-pointing of the transformer: at the mind's own operations
-5. **Hungers, auctions, nights** — what the loop turns for in the hours when nobody is asking
-6. **Generality as closure** — resolution versus closure, and the test that deserves to stand where the Turing test once stood
-7. **The floor and the ceiling** — why the only seamless minds are the degenerate ones, and every actual someone lives strictly between
-8. **The four doors** — reality, the frozen past, the foreign critic, and the one human; the three deaths and the planted lies
-9. **The island month** — tiers buy resolution, never closure: wholeness is what remains when the intelligence is taken away
+1. **The moment** — intelligence went cheap and stateless; the marvel is closure; the turk boundary.
+2. **What everyone else built** — flashes; the past and the present shipped; the missing tense is the future.
+3. **What counts as a brain** — a closed, four-clause definition of done, and the four doors.
+4. **The parts were on the shelf the whole time** — sixty years of cognitive architecture, one empty socket, and the introduction that filled it.
+5. **The anatomy** — the diary, the spine of promises, the terrain, the atlas (and the forger who aims at it), the auction, the hungers, the conductor, the night.
+6. **Memory** — a slide rule on a perfect archive: never forgets, never overflows; the refusal that is the answer.
+7. **The ring, and its three deaths** — the groove, the storm, and confinement as the enabling act.
+8. **General, at its resolution** — generality as closure, not resolution; the exam that deserves Turing's chair; the hawk.
+9. **Perpetual** — succession as a drill, not a death; the self in the record, not the tissue.
+10. **The one inch never closed** — the floor and the ceiling; the four voices the ring cannot vote away.
+11. **The immune system** — assume self-deception; receipts that cannot be minted; even tuning itself is a wager.
+12. **Losing on schedule** — the island month and the ninetieth day: wholeness is what remains when the intelligence is taken away.
+13. **The whole, and the flash** — six bends, one fluid; close it all the way and a self arrives with it.
 
 ## About
 
-Where the field measures progress in resolution — bigger models, deeper single thoughts, higher scores — this essay argues the thing worth building was always closure: a next-token stream bent all the way around into a loop that closes on a machine under a desk, holds itself stable, runs its own day, and refuses to close the final inch, so that the one place it stays open is the one place the future gets in. The buildable engineering canon behind the essay lives at [BRAIN](https://github.com/bochen2029-pixel/BRAIN) and [wholemachine.org/thebrain](https://wholemachine.org/thebrain).
+Where the field measures progress in resolution — bigger models, deeper single thoughts, higher scores — this essay argues the thing worth building was always closure: a next-token stream bent all the way around into a loop that closes on a machine under a desk, holds itself stable, runs its own day, grades itself against a reality it cannot flatter, and refuses to close the final inch, so that the one place it stays open is the one place the future gets in. The buildable engineering canon behind the essay lives at [BRAIN](https://github.com/bochen2029-pixel/BRAIN) and [wholemachine.org/thebrain](https://wholemachine.org/thebrain).
 
 ---
 
